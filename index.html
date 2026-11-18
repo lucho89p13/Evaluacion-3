@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Portafolio de Luis Marquez — Ingeniería en Realidad Virtual y Diseño de Juegos Digitales.">
+  <title>Luis Marquez | Portafolio</title>
+
+  <!-- Tipografías y hoja de estilos. Asegúrate de subir también el archivo styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <!-- ENCABEZADO -->
+    <header class="topbar">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">LM<span>.</span></span>
+        <span>Luis Marquez / DEV</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+      </nav>
+
+      <a class="nav-cta" href="mailto:luisdsalzarulo@gmail.com">Hablemos <span>↗</span></a>
+    </header>
+
+    <main>
+      <!-- PRESENTACIÓN -->
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> DISPONIBLE PARA NUEVAS PRÁCTICAS</p>
+
+          <h1>MODELADO 3D.<br><span class="outlined">ANIMACIÓN</span> Y VIDEOJUEGOS<span class="accent">.</span></h1>
+          <p class="hero-description">
+            Soy <strong>Luis Marquez</strong>, estudiante de Ingeniería en Realidad Virtual y Diseño de Juegos Digitales.
+            Me apasiona crear modelos 3D, darles vida mediante animación y desarrollar experiencias interactivas.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Ver mis Modelos 3D <span>↓</span></a>
+            <a class="text-link" href="mailto:luisdsalzarulo@gmail.com">Contactar <span>↗</span></a>
+          </div>
+
+          <div class="hero-meta">
+            <span>BLENDER</span><i></i><span>C# / BLUEPRINTS</span><i></i><span>VR / XR</span>
+          </div>
+        </div>
+
+        <!-- Ilustración decorativa hecha con CSS -->
+        <div class="hero-art" aria-label="Ilustración abstracta de un mundo digital">
+          <div class="art-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="planet"><div class="planet-shine"></div><div class="planet-ring"></div></div>
+          <div class="floating-card card-code"><span class="card-label">CURRENT BUILD</span><strong>LUIS_3D_WORLD</strong><span class="build-status">● PLAYABLE</span></div>
+          <div class="floating-card card-coord">X: 04.28<br>Y: 12.06<br>Z: 08.91</div>
+          <span class="art-cross cross-one">＋</span>
+          <span class="art-cross cross-two">＋</span>
+          <span class="art-caption">A WORLD IN PROGRESS</span>
+        </div>
+        <div class="scroll-note"><span class="scroll-line"></span> SCROLL PARA EXPLORAR</div>
+      </section>
+
+      <!-- PROYECTOS: Reemplaza las rutas img/proyectoX.png, los títulos, descripciones y enlaces -->
+      <section class="projects section-wrap" id="proyectos">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / MI TRABAJO</p><h2>Proyectos<span class="accent">.</span></h2></div>
+          <p class="section-intro">Modelos 3D y animaciones en los que he trabajado</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- TARJETA 1 -->
+          <article class="project-card">
+            <a class="project-image" href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto 1">
+              <img src="img/proyecto1.png" alt="Render del proyecto 1 en Blender">
+            </a>
+            <div class="project-info">
+              <div>
+                <h3>[Nombre de tu Modelo 1]</h3>
+                <p>[Describe qué modelaste en Blender, si tiene texturas PBR, rigging o animación y cómo lo optimizaste.]</p>
+              </div>
+            </div>
+            <a class="project-button" href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer">Ver proyecto <span>↗</span></a>
+          </article>
+
+          <!-- TARJETA 2 -->
+          <article class="project-card">
+            <a class="project-image" href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto 2">
+              <img src="img/proyecto2.png" alt="Render del proyecto 2 en Blender">
+            </a>
+            <div class="project-info">
+              <div>
+                <h3>[Nombre de tu Modelo 2]</h3>
+                <p>[Explica el concepto del modelo o escena, las herramientas de Blender usadas y qué aprendiste al crearlo.]</p>
+              </div>
+            </div>
+            <a class="project-button" href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer">Ver proyecto <span>↗</span></a>
+          </article>
+
+          <!-- TARJETA 3 -->
+          <article class="project-card">
+            <a class="project-image" href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer" aria-label="Ver proyecto 3">
+              <img src="img/proyecto3.png" alt="Render del proyecto 3 en Blender">
+            </a>
+            <div class="project-info">
+              <div>
+                <h3>[Nombre de tu Modelo 3]</h3>
+                <p>[Cuenta si este asset fue diseñado para videojuegos o VR, su conteo de polígonos o su ciclo de animación.]</p>
+              </div>
+            </div>
+            <a class="project-button" href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer">Ver proyecto <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ -->
+      <section class="about section-wrap" id="sobre-mi">
+        <div class="about-index"><p class="eyebrow">02 / SOBRE MÍ</p><span class="big-index">02</span></div>
+        <div class="about-content">
+          <h2>La tecnología es el medio.<br><span class="muted">La experiencia es el objetivo.</span></h2>
+          <p>
+            Actualmente estudio Ingeniería en Realidad Virtual y Diseño de Juegos Digitales. Me enfoco en el modelado 3D y la animación para dar identidad y movimiento a cada proyecto. Mi objetivo profesional es integrarme a una gran empresa de desarrollo para seguir perfeccionando mis habilidades, con la meta a futuro de llegar a trabajar en Nintendo.
+          </p>
+          <a class="text-link" href="mailto:luisdsalzarulo@gmail.com">Contactarme <span>↗</span></a>
+        </div>
+      </section>
+
+      <!-- HABILIDADES -->
+      <section class="skills section-wrap" id="habilidades">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / HABILIDADES</p><h2>Lo que hago<span class="accent">.</span></h2></div>
+          <p class="section-intro">Herramientas y conocimientos que aplico en mis desarrollos.</p>
+        </div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-num">01</span><h3>Modelado en Blender</h3><p>Modelado 3D · Topología y UV · Texturizado PBR</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">02</span><h3>Animación 3D</h3><p>Rigging · Keyframes · Animación de personajes y assets</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">03</span><h3>Optimización de Juegos</h3><p>Control de polígonos (LODs) · Baking · Rendimiento en tiempo real</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-num">04</span><h3>Programación Avanzada</h3><p>C# (Unity) · Blueprints (Unreal Engine) · Mecánicas interactivas</p><span class="skill-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section class="contact" id="contacto">
+        <div class="contact-inner">
+          <p class="eyebrow">04 / CONTACTO</p>
+          <h2>¿Creamos algo<br>juntos<span class="accent">?</span></h2>
+          <a class="contact-button" href="mailto:luisdsalzarulo@gmail.com">luisdsalzarulo@gmail.com <span>↗</span></a>
+        </div>
+        <div class="contact-decoration">LET'S<br>BUILD<br><span>WORLDS.</span></div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <a class="brand" href="#inicio"><span class="brand-mark">LM<span>.</span></span><span>LUIS MARQUEZ / DEV</span></a>
+      <p>"No necesito más que esfuerzo para salir adelante."</p>
+      <div class="social-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://sketchfab.com/" target="_blank" rel="noopener noreferrer">SKETCHFAB ↗</a>
+        <a href="https://itch.io/" target="_blank" rel="noopener noreferrer">ITCH.IO ↗</a>
+      </div>
+      <span class="copyright">© 2026 LUIS MARQUEZ</span>
+    </footer>
+
+  </div>
+</body>
+</html>
